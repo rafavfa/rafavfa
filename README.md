@@ -27,7 +27,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/rafavfa/rafavfa/refs/heads/main/paprika.gif" 
        alt="paprika" 
-       width="600">
+       width="1000">
 </p>
 
 <h5 align="center">  
